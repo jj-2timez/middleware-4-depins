@@ -1,0 +1,16 @@
+[package]
+name = "app"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+indradb-lib = "5.0.0"
+near-kit = { version = "0.18", default-features = false, features = ["wasi-http"] }
+plait = "0.10.0"
+pliego-css = "0.1.0-rc.2"
+serde_json = "1.0"
+thrash = { git = "https://github.com/jj-2timez/thrash", version = "0.1.0" }
+
+[build-dependencies]
+pliego-css-compiler = "0.1.0-rc.2"
+pliego-css-parser = "0.1.0-rc.2"

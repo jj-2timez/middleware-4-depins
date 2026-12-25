@@ -1,0 +1,10 @@
+[build]
+target = "wasm32-wasip2"
+
+[alias]
+check-app = "check -p app"
+build-app = "build -p app"
+check-contracts = "check -p contracts --target wasm32-unknown-unknown"
+build-contracts = "near build non-reproducible-wasm --manifest-path crates/contracts/Cargo.toml"
+build-contracts-reproducible = "near build reproducible-wasm --manifest-path crates/contracts/Cargo.toml"
+test-contracts = "test -p contracts --target x86_64-unknown-linux-gnu"
